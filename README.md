@@ -84,6 +84,8 @@ start index.html
 No installation or database setup is required because the project runs completely in the browser using **localStorage**.
 
 ---
+## Live Demo
+https://gayatri-kulkarni24.github.io/Client-side-todo-list-/
 
 ## Challenges Faced
 
