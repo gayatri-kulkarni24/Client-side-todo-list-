@@ -87,6 +87,8 @@ No installation or database setup is required because the project runs completel
 ## Live Demo
 https://gayatri-kulkarni24.github.io/Client-side-todo-list-/
 
+---
+
 ## Challenges Faced
 
 * Handling localStorage correctly
